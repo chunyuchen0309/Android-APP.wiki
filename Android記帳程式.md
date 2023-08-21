@@ -18,18 +18,3 @@
 **帳目查詢以及存款查詢**:檢視所有花費及存款並提供用份篩選、使用者姓名篩選以及類別篩選  
 **帳戶設定**:設定個人訊息並提供切換帳號功能  
 
-
-***
-
-![2](https://github.com/chunyuchen0309/Android-APP/assets/134032677/2fd0c95d-7352-4b15-a466-10f1760d8278)
-![3](https://github.com/chunyuchen0309/Android-APP/assets/134032677/4c891596-0d32-40e7-a891-197f06e44583)
-![4](https://github.com/chunyuchen0309/Android-APP/assets/134032677/8b04eee2-da19-43a9-aa5b-eb487b74f27c)
-![手機程式1](https://github.com/chunyuchen0309/Android-APP/assets/134032677/5abef96c-6f90-4943-9bc5-fb708d2bc0a0)
-
-
-
-
-
-
-
-***
