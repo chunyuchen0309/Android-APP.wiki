@@ -19,7 +19,7 @@
 **帳戶設定**:設定個人訊息並提供切換帳號功能
 
 
-以下為詳細功能展示***
+***
 
 ![2](https://github.com/chunyuchen0309/Android-APP/assets/134032677/2fd0c95d-7352-4b15-a466-10f1760d8278)
 ![3](https://github.com/chunyuchen0309/Android-APP/assets/134032677/4c891596-0d32-40e7-a891-197f06e44583)
