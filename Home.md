@@ -10,6 +10,10 @@
 ### 運用技術原件
 資料庫:Firebase  
 手機程式:Android  
-![](https://drive.google.com/file/d/1YvPHIl-biEn97fbujeLCxE9dRK-c5Qo1/view?usp=drive_link)
+
+### 程式頁面展示
+![手機程式主頁面](https://github.com/chunyuchen0309/Android-APP/assets/134032677/9a47d1c9-3f57-4185-8804-561484c7cc26)
+
+
 
 
